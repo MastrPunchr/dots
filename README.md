@@ -1,3 +1,2 @@
 # dots
-# dots
-# dots
+it's just dotfiles
