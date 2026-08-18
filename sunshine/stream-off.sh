@@ -1,0 +1,3 @@
+#!/bin/bash
+niri msg output HDMI-A-1 off
+niri msg output DP-1 on
